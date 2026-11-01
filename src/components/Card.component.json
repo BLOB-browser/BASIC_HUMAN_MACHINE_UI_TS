@@ -1,0 +1,19 @@
+{
+  "name": "Card",
+  "description": "Content container with optional title, subtitle, media, and actions.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["default", "elevated", "outlined", "ghost"],
+  "props": [
+    { "name": "variant",   "type": "enum",   "values": ["default", "elevated", "outlined", "ghost"], "default": "default" },
+    { "name": "cardTitle", "type": "node" },
+    { "name": "subtitle",  "type": "node" },
+    { "name": "leading",   "type": "node" },
+    { "name": "trailing",  "type": "node" },
+    { "name": "actions",   "type": "node" },
+    { "name": "mediaSrc",  "type": "string" },
+    { "name": "mediaAlt",  "type": "string" },
+    { "name": "href",      "type": "string" },
+    { "name": "children",  "type": "node" }
+  ],
+  "variantStyles": {}
+}

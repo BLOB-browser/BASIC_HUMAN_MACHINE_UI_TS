@@ -1,0 +1,11 @@
+{
+  "name": "Spinner",
+  "description": "Animated loading indicator.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["xs", "sm", "md", "lg", "xl"],
+  "props": [
+    { "name": "size",  "type": "enum",   "values": ["xs", "sm", "md", "lg", "xl"], "default": "md" },
+    { "name": "label", "type": "string", "default": "Loading…" }
+  ],
+  "variantStyles": {}
+}

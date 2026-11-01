@@ -1,0 +1,16 @@
+{
+  "name": "Select",
+  "description": "Dropdown selection input with single-value pick.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["sm", "md", "lg"],
+  "props": [
+    { "name": "size",          "type": "enum",    "values": ["sm", "md", "lg"], "default": "md" },
+    { "name": "label",         "type": "string" },
+    { "name": "placeholder",   "type": "string" },
+    { "name": "error",         "type": "string" },
+    { "name": "disabled",      "type": "boolean", "default": false },
+    { "name": "options",       "type": "node" },
+    { "name": "groups",        "type": "node" }
+  ],
+  "variantStyles": {}
+}

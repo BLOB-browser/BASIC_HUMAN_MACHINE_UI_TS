@@ -1,0 +1,12 @@
+{
+  "name": "Switch",
+  "description": "Toggle control for on/off states.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["default", "checked", "disabled"],
+  "props": [
+    { "name": "label",    "type": "node" },
+    { "name": "checked",  "type": "boolean", "default": false },
+    { "name": "disabled", "type": "boolean", "default": false }
+  ],
+  "variantStyles": {}
+}

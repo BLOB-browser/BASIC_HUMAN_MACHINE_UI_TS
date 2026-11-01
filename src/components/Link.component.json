@@ -1,0 +1,14 @@
+{
+  "name": "Link",
+  "description": "Navigational anchor or button-style inline link.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["default", "subtle", "danger"],
+  "props": [
+    { "name": "variant",   "type": "enum",    "values": ["default", "subtle", "danger"], "default": "default" },
+    { "name": "underline", "type": "enum",    "values": ["always", "hover", "never"],    "default": "hover" },
+    { "name": "href",      "type": "string" },
+    { "name": "asButton",  "type": "boolean", "default": false },
+    { "name": "children",  "type": "node",    "required": true }
+  ],
+  "variantStyles": {}
+}

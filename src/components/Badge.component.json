@@ -1,0 +1,12 @@
+{
+  "name": "Badge",
+  "description": "Small status or category indicator.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["default", "primary", "success", "warning", "danger", "info"],
+  "props": [
+    { "name": "variant", "type": "enum",   "values": ["default", "primary", "success", "warning", "danger", "info"], "default": "default" },
+    { "name": "mode",    "type": "enum",   "values": ["label", "dot", "count"],                                       "default": "label" },
+    { "name": "children","type": "node" }
+  ],
+  "variantStyles": {}
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Input",
+  "description": "Text input field with optional label, helper, and error states.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["sm", "md", "lg"],
+  "props": [
+    { "name": "size",        "type": "enum",   "values": ["sm", "md", "lg"], "default": "md" },
+    { "name": "label",       "type": "string" },
+    { "name": "placeholder", "type": "string" },
+    { "name": "helper",      "type": "string" },
+    { "name": "error",       "type": "string" },
+    { "name": "disabled",    "type": "boolean", "default": false }
+  ],
+  "variantStyles": {}
+}

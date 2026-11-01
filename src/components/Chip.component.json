@@ -1,0 +1,16 @@
+{
+  "name": "Chip",
+  "description": "Compact tag or filter element, optionally removable.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["default", "primary", "success", "warning", "danger", "ghost"],
+  "props": [
+    { "name": "variant",     "type": "enum",    "values": ["default", "primary", "success", "warning", "danger", "ghost"], "default": "default" },
+    { "name": "size",        "type": "enum",    "values": ["sm", "md"],                                                    "default": "sm" },
+    { "name": "icon",        "type": "node" },
+    { "name": "removable",   "type": "boolean", "default": false },
+    { "name": "interactive", "type": "boolean", "default": false },
+    { "name": "active",      "type": "boolean", "default": false },
+    { "name": "children",    "type": "node" }
+  ],
+  "variantStyles": {}
+}

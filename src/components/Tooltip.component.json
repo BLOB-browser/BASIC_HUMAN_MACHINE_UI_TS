@@ -1,0 +1,14 @@
+{
+  "name": "Tooltip",
+  "description": "Contextual hint shown on hover or focus.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["top", "right", "bottom", "left"],
+  "props": [
+    { "name": "content",       "type": "node",   "required": true },
+    { "name": "side",          "type": "enum",   "values": ["top", "right", "bottom", "left"], "default": "top" },
+    { "name": "align",         "type": "enum",   "values": ["start", "center", "end"],         "default": "center" },
+    { "name": "delayDuration", "type": "number", "default": 300 },
+    { "name": "children",      "type": "node",   "required": true }
+  ],
+  "variantStyles": {}
+}

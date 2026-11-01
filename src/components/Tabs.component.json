@@ -1,0 +1,12 @@
+{
+  "name": "Tabs",
+  "description": "Tabbed navigation between content panels.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["line", "pill", "boxed"],
+  "props": [
+    { "name": "variant",      "type": "enum",   "values": ["line", "pill", "boxed"], "default": "line" },
+    { "name": "items",        "type": "node",   "required": true },
+    { "name": "defaultValue", "type": "string" }
+  ],
+  "variantStyles": {}
+}

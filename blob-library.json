@@ -1,0 +1,10 @@
+{
+  "name": "basic-human-machine-ui",
+  "slug": "bhmui",
+  "version": "0.3.0",
+  "description": "BLOB Human Machine UI — base design system",
+  "extends": null,
+  "components": "src/components",
+  "tokens": "src/tokens",
+  "importFrom": "basic-human-machine-ui/react"
+}

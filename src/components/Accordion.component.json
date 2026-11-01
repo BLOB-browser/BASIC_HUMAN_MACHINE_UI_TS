@@ -1,0 +1,12 @@
+{
+  "name": "Accordion",
+  "description": "Collapsible content sections.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["single", "multiple"],
+  "props": [
+    { "name": "type",         "type": "enum",   "values": ["single", "multiple"], "default": "single" },
+    { "name": "items",        "type": "node",   "required": true },
+    { "name": "defaultValue", "type": "string" }
+  ],
+  "variantStyles": {}
+}

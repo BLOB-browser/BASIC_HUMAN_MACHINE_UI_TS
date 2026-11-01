@@ -1,0 +1,13 @@
+{
+  "name": "Dropdown",
+  "description": "Contextual menu triggered by an element.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["default"],
+  "props": [
+    { "name": "trigger", "type": "node",  "required": true },
+    { "name": "items",   "type": "node",  "required": true },
+    { "name": "side",    "type": "enum",  "values": ["top", "bottom"], "default": "bottom" },
+    { "name": "align",   "type": "enum",  "values": ["start", "center", "end"], "default": "start" }
+  ],
+  "variantStyles": {}
+}

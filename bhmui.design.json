@@ -1,0 +1,175 @@
+{
+  "name": "basic-human-machine-ui",
+  "version": "0.3.0",
+  "meta": {
+    "description": "BLOB design system — atoms and widgets for the BLOB ecosystem",
+    "repo": "https://github.com/marius-schairer/BASIC_HUMAN_MACHINE_UI_TS"
+  },
+  "tokens": {
+    "colors": {
+      "accent-primary": "var(--color-accent-primary)",
+      "surface": "var(--color-surface)",
+      "surface-elevated": "var(--color-surface-elevated)",
+      "surface-sunken": "var(--color-surface-sunken)",
+      "text-primary": "var(--color-text-primary)",
+      "text-secondary": "var(--color-text-secondary)",
+      "text-tertiary": "var(--color-text-tertiary)",
+      "border": "var(--color-border)",
+      "status-success": "var(--color-status-success)",
+      "status-warning": "var(--color-status-warning)",
+      "status-error": "var(--color-status-error)",
+      "status-info": "var(--color-status-info)"
+    },
+    "typography": {
+      "fontDisplay": "Geist",
+      "fontSans": "Inter, system-ui, sans-serif",
+      "fontMono": "JetBrains Mono, monospace",
+      "scale": {
+        "xs": "11px",
+        "sm": "13px",
+        "base": "14px",
+        "md": "15px",
+        "lg": "17px",
+        "xl": "20px",
+        "2xl": "24px"
+      }
+    },
+    "spacing": {
+      "1": "4px",
+      "2": "8px",
+      "3": "12px",
+      "4": "16px",
+      "5": "20px",
+      "6": "24px",
+      "8": "32px",
+      "10": "40px",
+      "12": "48px"
+    },
+    "radius": {
+      "sm": "4px",
+      "md": "8px",
+      "lg": "12px",
+      "xl": "16px",
+      "full": "9999px"
+    },
+    "shadows": {
+      "sm": "0 1px 2px rgba(0,0,0,0.05)",
+      "md": "0 4px 6px rgba(0,0,0,0.07)",
+      "lg": "0 10px 15px rgba(0,0,0,0.10)"
+    }
+  },
+  "components": [
+    {
+      "name": "Button",
+      "description": "Primary interactive element for triggering actions",
+      "importPath": "basic-human-machine-ui/react",
+      "variants": ["primary", "secondary", "ghost", "danger"],
+      "slots": ["default", "iconLeft", "iconRight"],
+      "preview": "<Button variant=\"primary\">Click me</Button>",
+      "props": [
+        { "name": "variant", "type": "enum", "values": ["primary", "secondary", "ghost", "danger"], "default": "primary", "description": "Visual style" },
+        { "name": "size", "type": "enum", "values": ["sm", "md", "lg"], "default": "md" },
+        { "name": "disabled", "type": "boolean", "default": false },
+        { "name": "loading", "type": "boolean", "default": false },
+        { "name": "iconOnly", "type": "boolean", "default": false },
+        { "name": "href", "type": "string", "description": "Renders as anchor when provided" },
+        { "name": "iconLeft", "type": "node" },
+        { "name": "iconRight", "type": "node" },
+        { "name": "children", "type": "node", "required": true }
+      ]
+    },
+    {
+      "name": "Input",
+      "description": "Text input with label, helper, and error states",
+      "importPath": "basic-human-machine-ui/react",
+      "variants": ["default", "error", "disabled"],
+      "preview": "<Input label=\"Email\" placeholder=\"you@example.com\" />",
+      "props": [
+        { "name": "size", "type": "enum", "values": ["sm", "md", "lg"], "default": "md" },
+        { "name": "label", "type": "string" },
+        { "name": "placeholder", "type": "string" },
+        { "name": "helper", "type": "string" },
+        { "name": "error", "type": "string" },
+        { "name": "disabled", "type": "boolean", "default": false },
+        { "name": "iconLeft", "type": "node" },
+        { "name": "iconRight", "type": "node" },
+        { "name": "action", "type": "node" }
+      ]
+    },
+    {
+      "name": "Badge",
+      "description": "Inline status label, dot indicator, or count pill",
+      "importPath": "basic-human-machine-ui/react",
+      "variants": ["default", "primary", "success", "warning", "danger", "info"],
+      "preview": "<Badge variant=\"primary\">New</Badge>",
+      "props": [
+        { "name": "variant", "type": "enum", "values": ["default", "primary", "success", "warning", "danger", "info"], "default": "default" },
+        { "name": "mode", "type": "enum", "values": ["label", "dot", "count"], "default": "label" },
+        { "name": "count", "type": "number" },
+        { "name": "dot", "type": "boolean", "default": false },
+        { "name": "children", "type": "node" }
+      ]
+    },
+    {
+      "name": "Switch",
+      "description": "Toggle switch with optional label and helper text",
+      "importPath": "basic-human-machine-ui/react",
+      "variants": ["default", "checked", "disabled"],
+      "preview": "<Switch label=\"Enable feature\" />",
+      "props": [
+        { "name": "label", "type": "node" },
+        { "name": "helper", "type": "string" },
+        { "name": "error", "type": "string" },
+        { "name": "disabled", "type": "boolean", "default": false },
+        { "name": "defaultChecked", "type": "boolean", "default": false },
+        { "name": "checked", "type": "boolean" },
+        { "name": "onCheckedChange", "type": "function" }
+      ]
+    },
+    {
+      "name": "Checkbox",
+      "description": "Checkbox with optional label and helper text",
+      "importPath": "basic-human-machine-ui/react",
+      "variants": ["default", "checked", "disabled", "error"],
+      "preview": "<Checkbox label=\"I agree to the terms\" />",
+      "props": [
+        { "name": "label", "type": "node" },
+        { "name": "helper", "type": "string" },
+        { "name": "error", "type": "string" },
+        { "name": "disabled", "type": "boolean", "default": false },
+        { "name": "defaultChecked", "type": "boolean", "default": false },
+        { "name": "checked", "type": "boolean" },
+        { "name": "onCheckedChange", "type": "function" }
+      ]
+    },
+    {
+      "name": "Avatar",
+      "description": "User avatar with image, initials fallback, and status indicator",
+      "importPath": "basic-human-machine-ui/react",
+      "variants": ["circle", "square"],
+      "preview": "<Avatar initials=\"MK\" size=\"md\" />",
+      "props": [
+        { "name": "size", "type": "enum", "values": ["xs", "sm", "md", "lg", "xl"], "default": "md" },
+        { "name": "shape", "type": "enum", "values": ["circle", "square"], "default": "circle" },
+        { "name": "src", "type": "string" },
+        { "name": "alt", "type": "string" },
+        { "name": "initials", "type": "string" },
+        { "name": "status", "type": "enum", "values": ["online", "away", "busy", "offline"] }
+      ]
+    },
+    {
+      "name": "Tooltip",
+      "description": "Floating label that appears on hover",
+      "importPath": "basic-human-machine-ui/react",
+      "variants": ["top", "right", "bottom", "left"],
+      "preview": "<Tooltip content=\"Helpful info\"><Button variant=\"ghost\">Hover me</Button></Tooltip>",
+      "slots": ["default"],
+      "props": [
+        { "name": "content", "type": "node", "required": true },
+        { "name": "side", "type": "enum", "values": ["top", "right", "bottom", "left"], "default": "top" },
+        { "name": "align", "type": "enum", "values": ["start", "center", "end"], "default": "center" },
+        { "name": "children", "type": "node", "required": true }
+      ]
+    }
+  ]
+}

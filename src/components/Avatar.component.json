@@ -1,0 +1,14 @@
+{
+  "name": "Avatar",
+  "description": "User or entity representation with image or initials fallback.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["circle", "square"],
+  "props": [
+    { "name": "shape",    "type": "enum",   "values": ["circle", "square"], "default": "circle" },
+    { "name": "size",     "type": "enum",   "values": ["xs", "sm", "md", "lg", "xl"], "default": "md" },
+    { "name": "src",      "type": "string" },
+    { "name": "alt",      "type": "string" },
+    { "name": "initials", "type": "string" }
+  ],
+  "variantStyles": {}
+}

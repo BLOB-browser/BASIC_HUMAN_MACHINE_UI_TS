@@ -1,0 +1,11 @@
+{
+  "name": "Toast",
+  "description": "Transient notification message.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["default", "success", "warning", "error"],
+  "props": [
+    { "name": "message",  "type": "string", "required": true },
+    { "name": "duration", "type": "number", "default": 4000 }
+  ],
+  "variantStyles": {}
+}

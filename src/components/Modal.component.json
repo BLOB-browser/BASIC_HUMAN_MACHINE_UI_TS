@@ -1,0 +1,15 @@
+{
+  "name": "Modal",
+  "description": "Dialog overlay for focused tasks or confirmations.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["sm", "md", "lg", "full"],
+  "props": [
+    { "name": "size",                 "type": "enum",    "values": ["sm", "md", "lg", "full"], "default": "md" },
+    { "name": "title",                "type": "node" },
+    { "name": "description",          "type": "node" },
+    { "name": "open",                 "type": "boolean", "required": true },
+    { "name": "closeOnOverlayClick",  "type": "boolean", "default": true },
+    { "name": "children",             "type": "node",    "required": true }
+  ],
+  "variantStyles": {}
+}
