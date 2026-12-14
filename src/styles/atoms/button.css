@@ -73,8 +73,16 @@
   border:           1px solid transparent;
 }
 .blob-button--ghost:hover:not(:disabled) {
-  background-color: var(--color-surface, rgba(0,0,0,0.05));
+  /* a tint of the text colour, so hover shows on any surface */
+  background-color: color-mix(in srgb, var(--color-text-primary, #000) 6%, transparent);
   opacity: 1;
+}
+
+/* Active (current page / pressed toggle) */
+.blob-button--ghost.blob-button--active,
+.blob-button--secondary.blob-button--active {
+  background-color: color-mix(in srgb, var(--color-text-primary, #000) 10%, transparent);
+  color:            var(--color-text-primary, #000);
 }
 
 .blob-button--danger {

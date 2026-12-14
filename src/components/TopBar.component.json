@@ -1,0 +1,15 @@
+{
+  "name": "TopBar",
+  "description": "App or window header with leading, title and trailing zones; draggable for desktop windows.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["default", "floating", "ghost"],
+  "props": [
+    { "name": "title",       "type": "string" },
+    { "name": "leading",     "type": "node" },
+    { "name": "trailing",    "type": "node" },
+    { "name": "centerTitle", "type": "boolean", "default": false },
+    { "name": "draggable",   "type": "boolean", "default": false },
+    { "name": "variant",     "type": "enum", "values": ["default", "floating", "ghost"], "default": "default" }
+  ],
+  "variantStyles": {}
+}

@@ -2,15 +2,62 @@
   "name": "Button",
   "description": "Primary interactive element for triggering actions.",
   "importPath": "basic-human-machine-ui/react",
-  "variants": ["primary", "secondary", "ghost", "danger"],
+  "variants": [
+    "primary",
+    "secondary",
+    "ghost",
+    "danger"
+  ],
   "props": [
-    { "name": "variant",  "type": "enum",    "values": ["primary", "secondary", "ghost", "danger"], "default": "primary" },
-    { "name": "size",     "type": "enum",    "values": ["sm", "md", "lg"],                          "default": "md" },
-    { "name": "disabled", "type": "boolean",                                                         "default": false },
-    { "name": "iconOnly", "type": "boolean",                                                         "default": false },
-    { "name": "leading",  "type": "node" },
-    { "name": "trailing", "type": "node" },
-    { "name": "children", "type": "node",    "required": true }
+    {
+      "name": "variant",
+      "type": "enum",
+      "values": [
+        "primary",
+        "secondary",
+        "ghost",
+        "danger"
+      ],
+      "default": "primary"
+    },
+    {
+      "name": "size",
+      "type": "enum",
+      "values": [
+        "sm",
+        "md",
+        "lg"
+      ],
+      "default": "md"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "iconOnly",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "leading",
+      "type": "node"
+    },
+    {
+      "name": "trailing",
+      "type": "node"
+    },
+    {
+      "name": "children",
+      "type": "node",
+      "required": true
+    },
+    {
+      "name": "active",
+      "type": "boolean",
+      "default": false
+    }
   ],
   "variantStyles": {}
 }

@@ -20,8 +20,13 @@ const buttonVariants = cva('blob-button', {
       true:  'blob-button--icon-only',
       false: '',
     },
+    /** Marks the current page / pressed toggle (for ghost and secondary buttons) */
+    active: {
+      true:  'blob-button--active',
+      false: '',
+    },
   },
-  defaultVariants: { variant: 'primary', size: 'md', iconOnly: false },
+  defaultVariants: { variant: 'primary', size: 'md', iconOnly: false, active: false },
 })
 
 export interface ButtonProps
@@ -35,12 +40,12 @@ export interface ButtonProps
 }
 
 export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
-  ({ className, variant, size, iconOnly, asChild, loading, disabled, iconLeft, iconRight, children, ...props }, ref) => {
+  ({ className, variant, size, iconOnly, active, asChild, loading, disabled, iconLeft, iconRight, children, ...props }, ref) => {
     const Comp = asChild ? Slot : 'button'
     return (
       <Comp
         ref={ref}
-        className={cn(buttonVariants({ variant, size, iconOnly }), className)}
+        className={cn(buttonVariants({ variant, size, iconOnly, active }), className)}
         disabled={disabled || loading}
         aria-busy={loading}
         {...props}

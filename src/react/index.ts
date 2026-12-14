@@ -15,6 +15,7 @@ export { Spinner,   type SpinnerProps }  from './Spinner'
 // Molecules
 export { ListItem,   type ListItemProps }   from './ListItem'
 export { EmptyState, type EmptyStateProps } from './EmptyState'
+export { TopBar,     type TopBarProps }     from './TopBar'
 
 // Widgets (Radix-backed)
 export { Modal,      type ModalProps }        from './widgets/Modal'
