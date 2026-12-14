@@ -40,6 +40,11 @@
   outline-offset: 2px;
 }
 
+/* Active — the selected card in a list */
+.blob-card--active {
+  border-color: var(--color-accent-primary, #000);
+}
+
 /* Media banner */
 .blob-card__media {
   width:      100%;

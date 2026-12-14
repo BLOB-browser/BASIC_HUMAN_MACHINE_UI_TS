@@ -29,6 +29,8 @@ export interface CardProps
   mediaAlt?: string;
   /** Render as an <a> when provided */
   href?: string;
+  /** Marks the selected card in a list (accent border) */
+  active?: boolean;
 }
 
 export const Card = React.forwardRef<HTMLDivElement, CardProps>(
@@ -44,7 +46,9 @@ export const Card = React.forwardRef<HTMLDivElement, CardProps>(
       mediaSrc,
       mediaAlt,
       href,
+      active,
       onClick,
+      onKeyDown,
       children,
       ...props
     },
@@ -88,7 +92,8 @@ export const Card = React.forwardRef<HTMLDivElement, CardProps>(
       return (
         <a
           href={href}
-          className={cn(cardVariants({ variant }), 'blob-card--clickable', className)}
+          className={cn(cardVariants({ variant }), 'blob-card--clickable', active && 'blob-card--active', className)}
+          aria-current={active || undefined}
           onClick={onClick as unknown as React.MouseEventHandler<HTMLAnchorElement>}
         >
           {inner}
@@ -99,8 +104,17 @@ export const Card = React.forwardRef<HTMLDivElement, CardProps>(
     return (
       <div
         ref={ref}
-        className={cn(cardVariants({ variant }), isClickable && 'blob-card--clickable', className)}
+        className={cn(cardVariants({ variant }), isClickable && 'blob-card--clickable', active && 'blob-card--active', className)}
         onClick={onClick}
+        onKeyDown={e => {
+          onKeyDown?.(e)
+          // role="button" must also react to Enter and Space
+          if (onClick && !e.defaultPrevented && e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) {
+            e.preventDefault()
+            e.currentTarget.click()
+          }
+        }}
+        aria-current={active || undefined}
         {...(onClick ? { role: 'button', tabIndex: 0 } : {})}
         {...props}
       >

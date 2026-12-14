@@ -73,3 +73,7 @@ export const Clickable: Story = {
     variant: 'outlined',
   },
 }
+
+export const Active: Story = {
+  args: { cardTitle: 'BLOB development', subtitle: 'Selected in a list', active: true, onClick: () => {} },
+}
