@@ -3,7 +3,7 @@ import { cva, type VariantProps } from 'class-variance-authority';
 import { cn } from '../utils/cn';
 
 const chipVariants = cva(
-  'blob-chip p-4 text-xs gap-1',
+  'blob-chip',
   {
     variants: {
       variant: {

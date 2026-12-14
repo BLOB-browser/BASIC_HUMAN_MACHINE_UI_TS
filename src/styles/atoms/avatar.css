@@ -5,7 +5,8 @@
   justify-content: center;
   border-radius:   50%;
   overflow:        hidden;
-  background:      var(--color-surface-elevated, #e0e0e0);
+  /* a tint of the text colour, so initials stand out on any surface */
+  background:      color-mix(in srgb, var(--color-text-primary, #000) 12%, transparent);
   color:           var(--color-text-secondary, rgba(0,0,0,0.7));
   font-family:     var(--font-display, sans-serif);
   font-weight:     600;

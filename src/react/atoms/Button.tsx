@@ -12,9 +12,9 @@ const buttonVariants = cva('blob-button', {
       danger:    'blob-button--danger',
     },
     size: {
-      sm: 'p-2 text-xs gap-1',
-      md: 'p-4 text-sm gap-2',
-      lg: 'p-6 text-base gap-2',
+      sm: 'blob-button--sm',
+      md: 'blob-button--md',
+      lg: 'blob-button--lg',
     },
     iconOnly: {
       true:  'blob-button--icon-only',

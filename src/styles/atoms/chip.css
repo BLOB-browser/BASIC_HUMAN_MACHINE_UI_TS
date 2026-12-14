@@ -10,6 +10,9 @@
   user-select:     none;
   border:          1px solid transparent;
   transition:      background-color 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+  padding:         var(--space-4);
+  font-size:       var(--text-ui-xs);
+  gap:             var(--space-1);
   -webkit-font-smoothing: antialiased;
 }
 

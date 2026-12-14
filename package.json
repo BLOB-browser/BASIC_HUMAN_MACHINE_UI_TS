@@ -61,7 +61,8 @@
     "build-storybook": "storybook build",
     "typecheck": "tsc --noEmit",
     "prepare": "npm run build",
-    "prepublishOnly": "npm run build"
+    "prepublishOnly": "npm run build",
+    "dev:css": "postcss src/styles/index.css -o dist/styles/index.css --watch"
   },
   "dependencies": {
     "@fontsource-variable/ibm-plex-sans": "^5.2.8",
