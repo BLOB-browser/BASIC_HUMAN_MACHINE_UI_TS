@@ -1,0 +1,17 @@
+{
+  "name": "Textarea",
+  "description": "Multi-line text field with optional label, helper, error and character count.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": [],
+  "props": [
+    { "name": "label",     "type": "string" },
+    { "name": "placeholder", "type": "string" },
+    { "name": "helper",    "type": "string" },
+    { "name": "error",     "type": "string" },
+    { "name": "rows",      "type": "number" },
+    { "name": "resizable", "type": "boolean", "default": true },
+    { "name": "showCount", "type": "boolean", "default": false },
+    { "name": "disabled",  "type": "boolean", "default": false }
+  ],
+  "variantStyles": {}
+}

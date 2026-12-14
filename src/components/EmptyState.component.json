@@ -1,0 +1,14 @@
+{
+  "name": "EmptyState",
+  "description": "What a list or page shows while it is empty: icon, title, description, actions.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["default", "compact"],
+  "props": [
+    { "name": "title",       "type": "string" },
+    { "name": "description", "type": "string" },
+    { "name": "icon",        "type": "node" },
+    { "name": "actions",     "type": "node" },
+    { "name": "compact",     "type": "boolean", "default": false }
+  ],
+  "variantStyles": {}
+}

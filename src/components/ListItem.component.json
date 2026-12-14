@@ -1,0 +1,17 @@
+{
+  "name": "ListItem",
+  "description": "One row in a list or navigation: leading icon, label, description, trailing meta. Clickable when onClick is set; iconOnly for rails.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": [],
+  "props": [
+    { "name": "label",       "type": "string" },
+    { "name": "description", "type": "string" },
+    { "name": "leading",     "type": "node" },
+    { "name": "trailing",    "type": "node" },
+    { "name": "active",      "type": "boolean", "default": false },
+    { "name": "disabled",    "type": "boolean", "default": false },
+    { "name": "danger",      "type": "boolean", "default": false },
+    { "name": "iconOnly",    "type": "boolean", "default": false }
+  ],
+  "variantStyles": {}
+}

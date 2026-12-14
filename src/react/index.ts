@@ -3,6 +3,7 @@ export { Button,    type ButtonProps }   from './atoms/Button'
 export { Input,     type InputProps }    from './atoms/Input'
 export { Checkbox,  type CheckboxProps } from './atoms/Checkbox'
 export { Switch,    type SwitchProps }   from './atoms/Switch'
+export { Textarea,  type TextareaProps } from './atoms/Textarea'
 export { Avatar,    type AvatarProps }   from './Avatar'
 export { Badge,     type BadgeProps }    from './Badge'
 export { Card,      type CardProps }     from './Card'
@@ -10,6 +11,10 @@ export { Chip,      type ChipProps }     from './Chip'
 export { Icon,      type IconProps }     from './Icon'
 export { Link,      type LinkProps }     from './Link'
 export { Spinner,   type SpinnerProps }  from './Spinner'
+
+// Molecules
+export { ListItem,   type ListItemProps }   from './ListItem'
+export { EmptyState, type EmptyStateProps } from './EmptyState'
 
 // Widgets (Radix-backed)
 export { Modal,      type ModalProps }        from './widgets/Modal'

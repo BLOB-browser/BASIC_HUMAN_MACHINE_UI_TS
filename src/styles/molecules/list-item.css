@@ -20,7 +20,9 @@
 /* Modifiers */
 .blob-list-item--clickable { cursor: pointer; }
 .blob-list-item--clickable:hover {
-  background: var(--color-surface, rgba(0,0,0,0.04));
+  /* a tint of the text colour, so hover shows on any surface */
+  background: color-mix(in srgb, var(--color-text-primary, #000) 6%, transparent);
+  color:      var(--color-text-primary, #000);
 }
 .blob-list-item--clickable:active {
   background: var(--color-surface-elevated, rgba(0,0,0,0.07));
@@ -32,8 +34,33 @@
 
 .blob-list-item--active {
   background:  var(--color-surface-elevated, rgba(0,0,0,0.06));
+  color:       var(--color-text-primary, #000);
   font-weight: 500;
 }
+.blob-list-item--active.blob-list-item--clickable:hover {
+  background: var(--color-surface-elevated, rgba(0,0,0,0.06));
+}
+
+/* Icon only — centered icon, for rails. Active shows an accent bar on the left. */
+.blob-list-item--icon-only {
+  position:        relative;
+  justify-content: center;
+  padding:         var(--space-3) 0;
+  border-radius:   0;
+}
+.blob-list-item--icon-only .blob-list-item__leading { color: inherit; }
+.blob-list-item--icon-only.blob-list-item--active { color: var(--color-text-primary, #000); }
+.blob-list-item--icon-only.blob-list-item--active::before {
+  content:       '';
+  position:      absolute;
+  left:          0;
+  top:           25%;
+  bottom:        25%;
+  width:         2px;
+  border-radius: 0 2px 2px 0;
+  background:    var(--color-accent-primary, #000);
+}
+
 .blob-list-item--disabled {
   opacity:        0.4;
   cursor:         not-allowed;
