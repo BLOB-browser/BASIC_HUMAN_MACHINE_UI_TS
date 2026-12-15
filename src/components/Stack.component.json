@@ -1,0 +1,15 @@
+{
+  "name": "Stack",
+  "description": "Lays children out in a column or a row with a gap from the density scale.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["column", "row"],
+  "props": [
+    { "name": "children",  "type": "node" },
+    { "name": "direction", "type": "enum", "values": ["column", "row"], "default": "column" },
+    { "name": "gap",       "type": "enum", "values": ["none", "xs", "sm", "md", "lg", "xl"], "default": "md" },
+    { "name": "align",     "type": "enum", "values": ["start", "center", "end", "stretch"] },
+    { "name": "justify",   "type": "enum", "values": ["start", "center", "end", "between"] },
+    { "name": "wrap",      "type": "boolean", "default": false }
+  ],
+  "variantStyles": {}
+}

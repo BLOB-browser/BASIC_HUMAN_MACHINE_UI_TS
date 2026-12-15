@@ -2,20 +2,20 @@
  * Tailwind color palette — typed convenience re-export.
  *
  * Themes import this to reference Tailwind values by name rather than
- * hardcoding hex strings. Overriding a shade in tailwind.config.ts
- * automatically propagates to every theme that references it here.
+ * hardcoding hex strings. The values are a generated copy of tailwindcss/colors
+ * (./tw-palette.ts, scripts/gen-tw-palette.mjs) — importing tailwindcss at runtime
+ * pulled Node-only code into browsers.
  *
  * Usage in a theme file:
  *   import { tw } from './tw'
  *   accentPrimary: tw.blue[600]
  */
 
-// @ts-ignore — tailwindcss/colors has no bundled .d.ts in some setups
-import twColors from 'tailwindcss/colors'
+import { twPalette } from './tw-palette'
 
 type Palette = Record<string, string | Record<string, string>>
 
-const c = twColors as unknown as Palette
+const c = twPalette as unknown as Palette
 
 function scale(name: string): Record<string, string> {
   return c[name] as Record<string, string>

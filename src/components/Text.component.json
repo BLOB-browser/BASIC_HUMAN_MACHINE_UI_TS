@@ -1,0 +1,12 @@
+{
+  "name": "Text",
+  "description": "Text in one of the type roles: headings h1–h5, body, body-sm, caption, overline, code.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["h1", "h2", "h3", "h4", "h5", "body", "body-sm", "caption", "overline", "code"],
+  "props": [
+    { "name": "children", "type": "string" },
+    { "name": "variant",  "type": "enum", "values": ["h1", "h2", "h3", "h4", "h5", "body", "body-sm", "caption", "overline", "code"], "default": "body" },
+    { "name": "color",    "type": "enum", "values": ["inherit", "default", "subtle", "primary", "success", "warning", "danger"], "default": "inherit" }
+  ],
+  "variantStyles": {}
+}

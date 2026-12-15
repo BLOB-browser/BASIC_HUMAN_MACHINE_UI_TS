@@ -5,6 +5,7 @@
   height:     1px;
   background: var(--color-border, #e5e5e5);
   border:     none;
+  margin:     0;
   flex-shrink: 0;
 }
 

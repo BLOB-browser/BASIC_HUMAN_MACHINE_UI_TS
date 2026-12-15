@@ -16,6 +16,9 @@ export { Spinner,   type SpinnerProps }  from './Spinner'
 export { ListItem,   type ListItemProps }   from './ListItem'
 export { EmptyState, type EmptyStateProps } from './EmptyState'
 export { TopBar,     type TopBarProps }     from './TopBar'
+export { Text,       type TextProps }       from './Text'
+export { Stack,      type StackProps }      from './Stack'
+export { Divider,    type DividerProps }    from './Divider'
 
 // Widgets (Radix-backed)
 export { Modal,      type ModalProps }        from './widgets/Modal'

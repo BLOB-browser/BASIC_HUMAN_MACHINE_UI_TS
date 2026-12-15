@@ -52,3 +52,15 @@
 .blob-text--color-success { color: var(--color-success-text); }
 .blob-text--color-warning { color: var(--color-warning-text); }
 .blob-text--color-danger  { color: var(--color-destructive-text); }
+
+/* Sizes — follow the density scale */
+.blob-text--h1      { font-size: var(--text-ui-2xl, 22px); font-weight: 700; line-height: 1.25; }
+.blob-text--h2      { font-size: var(--text-ui-xl, 18px);  font-weight: 700; line-height: 1.3; }
+.blob-text--h3      { font-size: var(--text-ui-lg, 16px);  font-weight: 600; line-height: 1.35; }
+.blob-text--h4      { font-size: var(--text-ui-base, 14px); font-weight: 600; line-height: 1.4; }
+.blob-text--h5      { font-size: var(--text-ui-sm, 13px);  font-weight: 600; line-height: 1.4; }
+.blob-text--body    { font-size: var(--text-ui-base, 14px); line-height: 1.55; }
+.blob-text--body-sm { font-size: var(--text-ui-sm, 13px);  line-height: 1.5; }
+.blob-text--caption { font-size: var(--text-ui-xs, 11px);  line-height: 1.45; }
+.blob-text--overline { font-size: var(--text-ui-xs, 11px); font-weight: 600; line-height: 1.45; }
+.blob-text--code    { font-size: 0.9em; }

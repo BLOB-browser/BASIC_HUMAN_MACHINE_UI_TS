@@ -1,0 +1,11 @@
+{
+  "name": "Divider",
+  "description": "A thin line that separates content; optional label, or vertical inside a row.",
+  "importPath": "basic-human-machine-ui/react",
+  "variants": ["horizontal", "labeled", "vertical"],
+  "props": [
+    { "name": "label",    "type": "string" },
+    { "name": "vertical", "type": "boolean", "default": false }
+  ],
+  "variantStyles": {}
+}

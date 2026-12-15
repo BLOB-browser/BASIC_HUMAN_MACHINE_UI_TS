@@ -1,0 +1,29 @@
+/* Stack — lays children out in a row or a column with a gap from the density scale */
+.blob-stack {
+  display:        flex;
+  flex-direction: column;
+  gap:            var(--space-3, 12px);
+  min-width:      0;
+}
+.blob-stack--row  { flex-direction: row; }
+.blob-stack--wrap { flex-wrap: wrap; }
+
+.blob-stack--gap-none { gap: 0; }
+.blob-stack--gap-xs   { gap: var(--space-1, 4px); }
+.blob-stack--gap-sm   { gap: var(--space-2, 8px); }
+.blob-stack--gap-md   { gap: var(--space-3, 12px); }
+.blob-stack--gap-lg   { gap: var(--space-4, 16px); }
+.blob-stack--gap-xl   { gap: var(--space-6, 24px); }
+
+.blob-stack--align-start   { align-items: flex-start; }
+.blob-stack--align-center  { align-items: center; }
+.blob-stack--align-end     { align-items: flex-end; }
+.blob-stack--align-stretch { align-items: stretch; }
+
+.blob-stack--justify-start   { justify-content: flex-start; }
+.blob-stack--justify-center  { justify-content: center; }
+.blob-stack--justify-end     { justify-content: flex-end; }
+.blob-stack--justify-between { justify-content: space-between; }
+
+/* A child that takes the remaining space */
+.blob-stack > .blob-stack__grow { flex: 1 1 auto; min-width: 0; }

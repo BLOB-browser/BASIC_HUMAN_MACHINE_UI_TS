@@ -9,6 +9,9 @@
 /* Foundation — density + device CSS vars (must come first) */
 @import './density.css';
 
+/* Layout */
+@import './layout/stack.css';
+
 /* Atoms */
 @import './atoms/button.css';
 @import './atoms/avatar.css';
